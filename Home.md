@@ -105,7 +105,7 @@ satisfying the principle of parsimony. The options of `Header` and
 parameters and quantitative values, respectively. The file name(s) of
 the exports will be taken as is.[1]
 
-[Scheme 1. Mascot export](https://github.com/qzhang503/proteoQ/blob/master/vignettes/images/mascot/mascot_export.png)
+[Scheme 2. Mascot export](https://github.com/qzhang503/proteoQ/blob/master/vignettes/images/mascot/mascot_export.png)
 
 The same peptide sequence under different PSM files can be assigned to
 different protein IDs when
@@ -117,7 +117,7 @@ Daemon](http://www.matrixscience.com/daemon.html). If the option is
 disabled, peptide sequences that have been assigned to multiple protein
 IDs will be removed for now when constructing peptide reports.
 
-<img src="images\mascot\mascot_daemon.png" width="45%" style="display: block; margin: auto;" />
+[Scheme 2. Mascot daemon](https://github.com/qzhang503/proteoQ/blob/master/vignettes/images/mascot/mascot_daemon.png)
 
 The merged search may become increasingly cumbersome with growing data
 sets. In this example, I combined the MS peak lists from the Hp-RP
@@ -156,7 +156,7 @@ granularity for uses in linear modeling. Description of the column keys
 can be found from the help document by entering `?proteoQ::load_expts`
 from a `R` console.
 
-<img src="images\installation\three_tier_expt_smry.png" width="80%" style="display: block; margin: auto;" />
+[Scheme 3. Three-tier design](https://github.com/qzhang503/proteoQ/blob/master/vignettes/images/mascot/three_tier_expt_smry.png)
 
 We next copy over a pre-compiled `expt_smry.xlsx` and a `frac_smry.xlsx`
 to the working directory:
