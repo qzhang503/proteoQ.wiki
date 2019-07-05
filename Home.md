@@ -105,7 +105,7 @@ satisfying the principle of parsimony. The options of `Header` and
 parameters and quantitative values, respectively. The file name(s) of
 the exports will be taken as is.[1]
 
-<img src="images\mascot\mascot_export.png" width="45%" style="display: block; margin: auto;" />
+[Scheme 1. Mascot export](https://github.com/qzhang503/proteoQ/blob/master/vignettes/images/mascot/mascot_export.png)
 
 The same peptide sequence under different PSM files can be assigned to
 different protein IDs when
