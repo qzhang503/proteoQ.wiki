@@ -156,7 +156,7 @@ granularity for uses in linear modeling. Description of the column keys
 can be found from the help document by entering `?proteoQ::load_expts`
 from a `R` console.
 
-[Scheme 3. Three-tier design](https://github.com/qzhang503/proteoQ/blob/master/vignettes/images/mascot/three_tier_expt_smry.png)
+[Scheme 3. Three-tier design](https://github.com/qzhang503/proteoQ/blob/master/vignettes/images/installation/three_tier_expt_smry.png)
 
 We next copy over a pre-compiled `expt_smry.xlsx` and a `frac_smry.xlsx`
 to the working directory:
